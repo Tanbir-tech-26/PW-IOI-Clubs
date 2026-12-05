@@ -1,0 +1,8 @@
+{
+  "name": "PW IOI Clubs",
+  "description": "College Performance Ecosystem for PW IOI Clubs — centralized student achievements, club management, mentor reviews, live leaderboards, and institutional analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
